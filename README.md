@@ -1,19 +1,19 @@
-<h1 align="center">Hi 👋, I'm Alexis Balboteo</h1>
-<h3 align="center">I'm going to become the best full stack developer.</h3>
+# Hi, I'm Alexis Balboteo
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=balboteo-alexis&label=Profile%20views&color=0e75b6&style=flat" alt="balboteo-alexis" /> </p>
+I'm a second-year **Multiplatform Application Development (DAM)** student at IES Playamar in Spain. I enjoy working with Java and Python, and I'm learning how mobile apps communicate with backend services.
 
-- 🌱 I’m currently learning **Java, mySql**
+## Selected coursework
 
-- 👨‍💻 All of my projects are available at [https://github.com/Balboteo-Alexis?tab=projects](https://github.com/Balboteo-Alexis?tab=projects)
+| Project | What I explored |
+| --- | --- |
+| [TCP quote server](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programacion%20Servicios%20PsP/Cliente_servidor_java/src/cliente_servidor/Servidor.java) | Handling concurrent connections with Java 21 virtual threads. Each client receives a random quote over TCP. |
+| [Testing Python functions](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Python/Librerias/ejemplo_test.py) | Writing seven tests with pytest for sums and factorials, including zero, negative numbers and unexpected input types. |
+| [Text utilities in Dart](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programaci%C3%B3n%20Multimedia/Alexis_Balboteo/utilidades_texto.dart) | Using regular expressions to match licence plate patterns and string operations to detect palindromes. |
 
-- 💬 Ask me about **C++ or Java**
+[Browse my second-year coursework](https://github.com/Balboteo-Alexis/Balboteo_DAM_2)
 
-- 📫 How to reach me **Alexisbalboteo15@gmail.com**
+## What I want to build next
 
+My next goal is a mobile notes app backed by a REST API. The first milestone is simple — save a note on my phone, close the app and retrieve it from the server when I reopen it.
 
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+[Email me](mailto:Alexisbalboteo15@gmail.com) · [All repositories](https://github.com/Balboteo-Alexis?tab=repositories)
