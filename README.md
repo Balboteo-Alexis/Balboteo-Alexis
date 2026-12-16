@@ -21,30 +21,25 @@ My goal is to become a versatile software developer, creating efficient, reliabl
 
 [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,eclipse)](https://skillicons.dev)
 
-## 💻 From My Code
+## 🎬 Featured Project — Cine Azul
 
-### Concurrent TCP Server · Java 21
+An interactive cinema seat reservation application built with Angular and TypeScript.
 
-One of my networking exercises, where I implemented a TCP server capable of handling multiple clients simultaneously using virtual threads.
+[![Cine Azul](https://raw.githubusercontent.com/Balboteo-Alexis/angular-dashboard/main/docs/cine-azul.png)](https://github.com/Balboteo-Alexis/angular-dashboard)
 
-```java
-try (ServerSocket serverSocket = new ServerSocket(PORT);
-     ExecutorService pool = Executors.newVirtualThreadPerTaskExecutor()) {
+### Main Features
 
-    System.out.println("Servidor QOTD TCP escuchando en el puerto " + PORT);
+- Interactive seat selection.
+- Real-time price calculation.
+- Booking confirmation and cancellation.
+- Undo the latest reservation.
+- Responsive design.
 
-    while (true) {
-        Socket client = serverSocket.accept();
-        pool.submit(() -> handleClient(client));
-    }
-}
-```
+### Technologies
 
-The server assigns a virtual thread to each connection, allowing multiple clients to receive random quotes concurrently.
+[![Technologies](https://skillicons.dev/icons?i=angular,ts,html,css)](https://skillicons.dev)
 
-`Java 21` `TCP/IP` `Sockets` `Concurrency`
-
-[View source code ↗](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programacion%20Servicios%20PsP/Cliente_servidor_java/src/cliente_servidor/Servidor.java) · [Explore all my exercises ↗](https://github.com/Balboteo-Alexis/Balboteo_DAM_2)
+[![View Project](https://img.shields.io/badge/View_Project-00B6DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balboteo-Alexis/angular-dashboard)
 
 ## 🚀 Next Project — Mobile Notes App
 
