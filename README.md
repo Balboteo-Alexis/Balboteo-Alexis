@@ -1,29 +1,66 @@
 ![Alexis Balboteo — Mobile apps and backend development](./capas.svg)
 
-I'm a second-year **Multiplatform Application Development (DAM)** student at IES Playamar in Spain. I’m learning how to connect mobile apps to backend services, from opening a TCP socket to deciding what happens when a request fails.
+## 👋 About Me
 
-[All repositories](https://github.com/Balboteo-Alexis?tab=repositories)
+I'm **Alexis Balboteo**, a second-year Multiplatform Application Development (DAM) student at IES Playamar, Spain.
 
-## Featured project · TCP quote server
+I'm passionate about **mobile development, backend systems and problem solving**. I enjoy building applications, exploring new technologies and understanding how software works behind the scenes.
 
-[**Explore the Java 21 server →**](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programacion%20Servicios%20PsP/Cliente_servidor_java/src/cliente_servidor/Servidor.java)
+My goal is to become a versatile software developer, creating efficient, reliable and user-friendly applications.
 
-Connect to port `1717` and the server sends one random quote, then closes the connection. Each client gets its own virtual thread so the server can keep accepting connections while it responds.
+## 🛠️ Tech Stack
 
-```text
-Client  →  TCP connection  →  Server
-Client  ←  "La simplicidad es el alma de la eficiencia."
+**Languages & Databases**
+
+[![My Skills](https://skillicons.dev/icons?i=java,python,dart,mysql)](https://skillicons.dev)
+
+**Tools & Environments**
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,eclipse)](https://skillicons.dev)
+
+## 💻 From My Code
+
+### Concurrent TCP Server · Java 21
+
+One of my networking exercises, where I implemented a TCP server capable of handling multiple clients simultaneously using virtual threads.
+
+```java
+try (ServerSocket serverSocket = new ServerSocket(PORT);
+     ExecutorService pool = Executors.newVirtualThreadPerTaskExecutor()) {
+
+    System.out.println("Servidor QOTD TCP escuchando en el puerto " + PORT);
+
+    while (true) {
+        Socket client = serverSocket.accept();
+        pool.submit(() -> handleClient(client));
+    }
+}
 ```
 
-## More coursework
+The server assigns a virtual thread to each connection, allowing multiple clients to receive random quotes concurrently.
 
-| Code | What I practised |
-| --- | --- |
-| [Python · pytest](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Python/Librerias/ejemplo_test.py) | Writing seven tests for sums and factorials, including how to handle zero, negative numbers and invalid types. |
-| [Dart · Text utilities](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programaci%C3%B3n%20Multimedia/Alexis_Balboteo/utilidades_texto.dart) | Matching licence plate patterns with regular expressions and detecting palindromes while ignoring spaces and letter case. |
+`Java 21` `TCP/IP` `Sockets` `Concurrency`
 
-[Browse all my second-year coursework →](https://github.com/Balboteo-Alexis/Balboteo_DAM_2)
+[View source code ↗](https://github.com/Balboteo-Alexis/Balboteo_DAM_2/blob/main/Programacion%20Servicios%20PsP/Cliente_servidor_java/src/cliente_servidor/Servidor.java) · [Explore all my exercises ↗](https://github.com/Balboteo-Alexis/Balboteo_DAM_2)
 
-## Next project · Mobile notes
+## 🚀 Next Project — Mobile Notes App
 
-My first milestone is to save a note through a REST API, close the app and fetch the same note from the server when I reopen it.
+A cross-platform mobile application for creating, organising and synchronising personal notes through a REST API.
+
+**Planned features**
+- User authentication.
+- Create, edit and delete notes.
+- Database persistence.
+- Synchronisation across devices.
+
+**Planned technologies**
+
+[![Next Project](https://skillicons.dev/icons?i=flutter,dart,python,fastapi,postgres)](https://skillicons.dev)
+
+> 🟡 Status: Planning
+
+---
+
+<p align="center">
+  <i>Always learning, always building.</i>
+</p>
