@@ -2,7 +2,7 @@
 
 I'm a second-year **Multiplatform Application Development (DAM)** student at IES Playamar in Spain. I’m learning how to connect mobile apps to backend services, from opening a TCP socket to deciding what happens when a request fails.
 
-[Email me](mailto:Alexisbalboteo15@gmail.com) · [All repositories](https://github.com/Balboteo-Alexis?tab=repositories)
+[All repositories](https://github.com/Balboteo-Alexis?tab=repositories)
 
 ## Featured project · TCP quote server
 
