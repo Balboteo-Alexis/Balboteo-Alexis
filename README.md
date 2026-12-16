@@ -8,6 +8,9 @@ I'm passionate about **mobile development, backend systems and problem solving**
 
 My goal is to become a versatile software developer, creating efficient, reliable and user-friendly applications.
 
+[![CV](https://img.shields.io/badge/View_My_CV-00B6DA?style=for-the-badge&logo=readme&logoColor=white)](./Alexis_Balboteo_CV.pdf)
+[![GitHub](https://img.shields.io/badge/My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Balboteo-Alexis?tab=repositories)
+
 ## 🛠️ Tech Stack
 
 **Languages & Databases**
@@ -48,6 +51,7 @@ The server assigns a virtual thread to each connection, allowing multiple client
 A cross-platform mobile application for creating, organising and synchronising personal notes through a REST API.
 
 **Planned features**
+
 - User authentication.
 - Create, edit and delete notes.
 - Database persistence.
